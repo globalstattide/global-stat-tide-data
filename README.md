@@ -2,7 +2,7 @@
 
 The research behind every ranking on the **[Global Stat Tide](https://www.youtube.com/@GlobalStatTide)** YouTube channel, published openly so anyone can check our numbers, reuse them, or correct us.
 
-**40 datasets · 4,114 rows · every dataset linked to its video, its sources and its method**
+**47 datasets · 4,930 rows · every dataset linked to its video, its sources and its method**
 
 ## How we work
 - Every video starts as a research spreadsheet built from public, citable sources: IMF, World Bank, UN, Forbes, Britannica, Wikipedia (cited entries), official records and major news outlets.
@@ -54,6 +54,13 @@ The research behind every ranking on the **[Global Stat Tide](https://www.youtub
 | 2026-11-05 | [Founders of World's Biggest AI Companies!](https://www.youtube.com/watch?v=PIlUfKRtFBw) | [2026-11_ai-company-founders](datasets/2026-11_ai-company-founders/) | 70 |
 | 2026-11-08 | [The Real Heights of Famous People Will Shock You](https://www.youtube.com/watch?v=bnoMj8RtFOY) | [2026-11_real-heights-famous-people](datasets/2026-11_real-heights-famous-people/) | 102 |
 | 2026-11-12 | [Hollywood Fathers vs. Sons: Who's More Famous Now?](https://www.youtube.com/watch?v=SLyA8O87h7U) | [2026-11_hollywood-fathers-sons](datasets/2026-11_hollywood-fathers-sons/) | 72 |
+| 2026-11-15 | [72 Rich People Who Lost It All and Didn't Recover](https://www.youtube.com/watch?v=0MRlFHoKLME) | [2026-11_fortunes-lost](datasets/2026-11_fortunes-lost/) | 71 |
+| 2026-11-19 | [Which Actor Played the Real Person? You Won't Believe the Match](https://www.youtube.com/watch?v=b2yf7xqEVFU) | [2026-11_actors-who-played-real-people](datasets/2026-11_actors-who-played-real-people/) | 128 |
+| 2026-11-22 | [116 Brands You Didn't Know Changed Nationality](https://www.youtube.com/watch?v=l8swzzpm6lA) | [2026-11_brands-changed-nationality](datasets/2026-11_brands-changed-nationality/) | 116 |
+| 2026-11-26 | [97 Brands You Didn't Know Were Started by Women](https://www.youtube.com/watch?v=tthjOfwT6_s) | [2026-11_women-founders](datasets/2026-11_women-founders/) | 97 |
+| 2026-11-29 | [Celebrities You Should Never Pick a Fight With](https://www.youtube.com/watch?v=ojd-qk4JICM) | [2026-11_celebrity-martial-arts](datasets/2026-11_celebrity-martial-arts/) | 132 |
+| 2026-12-03 | [Hollywood's Longest Marriages, Ranked](https://www.youtube.com/watch?v=P5ZwBLgxSyo) | [2026-12_hollywood-couples](datasets/2026-12_hollywood-couples/) | 82 |
+| 2026-12-06 | [You Won't Guess Where These Brands Were Born](https://www.youtube.com/watch?v=zPnU739aPkE) | [2026-12_state-brands](datasets/2026-12_state-brands/) | 190 |
 
 ## Not included
 Four videos have no public dataset: two rankings were built on proprietary third-party index data (passport strength, cost of living), one could not be matched reliably to its sources (largest shopping malls), and one dealt with personal health matters of real people (addiction).
